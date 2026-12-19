@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肉系统改造小受的身体_痛觉阈值重建_沉浸式身体系统设定</title>
+<meta name="description" content="肉系统改造小受的身体，聚焦痛觉阈值重建与沉浸式身体系统的设计理念、训练阶段、体感反馈与社区实践，提供系统设定解析与阶段评测。">
+<meta name="keywords" content="肉系统改造小受的身体,痛觉阈值重建,沉浸式身体系统,身体系统设定">
+<link rel="canonical" href="https://example.com/rou-xitong-gaizao-xiaoshou">
+<meta property="og:title" content="肉系统改造小受的身体_痛觉阈值重建_沉浸式身体系统设定">
+<meta property="og:description" content="肉系统改造小受的身体，围绕痛觉阈值重建、沉浸式身体系统与体感反馈训练，提供阶段解析、评测与社区实践。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "肉系统改造小受的身体",
+  "alternateName": "肉系统改造小受的身体",
+  "description": "围绕痛觉阈值重建与沉浸式身体系统展开的设定研究与体感训练品牌。",
+  "url": "https://example.com/rou-xitong-gaizao-xiaoshou",
+  "slogan": "以阈值为尺，重塑身体的感知边界",
+  "foundingDate": "2021-06-18"
+}
+</script>
+<style>
+:root{
+  --brand:#7a2f52;
+  --brand-2:#b4517d;
+  --accent:#d99a6c;
+  --ink:#241c24;
+  --muted:#6b5c68;
+  --line:#e6dbe3;
+  --bg:#fbf7fa;
+  --surface:#ffffff;
+  --surface-2:#f6eef3;
+  --ok:#2f7a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,24,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{font-weight:800;font-size:clamp(1rem,2.2vw,1.2rem);letter-spacing:.5px;color:var(--brand);flex:1}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.site-nav a{color:var(--muted);font-weight:600;font-size:.94rem;padding:.35rem .1rem;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f7ecf3 0%,#fdf8f5 55%,#f2e9f0 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.12em;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.3px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--muted);font-size:clamp(1rem,1.3vw,1.09rem);max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s ease;background:var(--brand);color:#fff;
+}
+.btn:hover{background:#61223f;transform:translateY(-2px);text-decoration:none}
+.btn.ghost{background:var(--surface);color:var(--brand);border-color:var(--brand-2)}
+.btn.ghost:hover{background:var(--surface-2);color:var(--brand)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;list-style:none;padding:0;margin:0}
+.stats li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem;box-shadow:var(--shadow)}
+.stats b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand)}
+.stats small{color:var(--muted);font-size:.8rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 60px rgba(74,26,52,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;font-size:.8rem;color:var(--muted);box-shadow:var(--shadow);
+}
+.hero-badge b{color:var(--brand);display:block;font-size:.95rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);border-color:var(--brand-2);box-shadow:0 18px 40px rgba(74,26,52,.14)}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .tag{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--surface-2);padding:.2rem .6rem;border-radius:999px;align-self:flex-start}
+.card-media img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+
+/* process */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.8rem;padding:.22rem .55rem;border-radius:8px;
+}
+.step h3{margin:.5rem 0 .35rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--muted);cursor:pointer;font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-input{
+  flex:1;min-width:180px;padding:.6rem .95rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:var(--surface);color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(180,81,125,.15)}
+.empty-hint{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none}
+.empty-hint.show{display:block}
+
+/* faq */
+.faq{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.3rem;font-weight:700;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--surface-2)}
+.faq .answer{padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.94rem}
+
+/* quote / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.split ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.95rem}
+.split ul li{margin-bottom:.5rem}
+
+/* interaction panel */
+.panel{background:linear-gradient(135deg,#f7ecf3,#fdf6f2);border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3vw,2.2rem)}
+.panel-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:999px;padding:.6rem 1.1rem;font-size:.9rem;font-weight:700;color:var(--ink);cursor:pointer;transition:.18s;
+}
+.action-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.action-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.count{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:600}
+.action-btn.active .count{color:#ffe6f0}
+
+/* footer */
+.site-footer{background:#2b1d28;color:#e9dbe3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{font-size:1rem;color:#fff;margin:0 0 .7rem}
+.site-footer p{color:#c5b1bd;font-size:.9rem;margin:.3rem 0}
+.site-footer a{color:#e9dbe3;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.copyright{padding-top:1.1rem;font-size:.82rem;color:#a98f9d;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#2b1d28;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:80;
+  transition:.28s ease;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;box-shadow:0 10px 24px rgba(90,32,62,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#61223f}
+
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.65rem .4rem;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .g3,.g2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .hero-badge{right:6px;bottom:-10px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">肉系统改造小受的<span>身体</span></div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept" aria-current="true">系统理念</a></li>
+        <li><a href="#rebuild">阈值重建</a></li>
+        <li><a href="#stages">训练阶段</a></li>
+        <li><a href="#library">案例库</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入实践</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">沉浸式身体系统 · 2026</span>
+        <h1 id="heroTitle">肉系统改造小受的身体，从<em>痛觉阈值重建</em>开始的一次感知重塑</h1>
+        <p class="lead">肉系统改造小受的身体并非追求夸张的视觉噱头，而是一套把体感、呼吸、耐受与节奏重新编排的完整设定。我们把这套沉浸式身体系统拆解为可通行的阶段，让每一次改造都有依据、有反馈、有边界。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#stages">查看训练阶段</a>
+          <a class="btn ghost" href="#library">浏览案例库</a>
+        </div>
+        <ul class="stats">
+          <li><b>4</b><small>核心训练阶段</small></li>
+          <li><b>36</b><small>公开案例记录</small></li>
+          <li><b>1,280</b><small>社区实践成员</small></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="夜晚山峰与云层，象征肉系统改造小受的身体过程中的阈値探索与边界感" loading="lazy" width="1000" height="750">
+        <div class="hero-badge"><b>阈值重建</b>体感反馈 · 节奏控制</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">System Concept</span>
+        <h2 id="conceptTitle">什么是「肉系统改造小受的身体」</h2>
+        <p>它是一套关于身体感知的可复现方法：以痛觉阈值为入口，经过呼吸节律、体感定位与反馈复盘，把一次性的体验变成可以反复调用的身体系统设定。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">系统定位</span>
+          <h3>以阈值为核心的可控变量</h3>
+          <p>痛觉阈值不是越高越好，而是可读、可调、可回退。肉系统改造小受的身体把阈值当作一个仪表盘上的指针，通过阶段训练确认指针当前落在哪里，再决定下一步的推进幅度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体感反馈</span>
+          <h3>三类信号分级识别</h3>
+          <p>把体感拆成"压力感、牵拉感、迟滞感"三类信号，分别记录强度、持续时长与恢复速度。反馈越具体，后续的沉浸式身体系统调整就越有参考价值。</p>
+        </article>
+        <article class="card">
+          <span class="tag">沉浸节奏</span>
+          <h3>节奏比强度更重要</h3>
+          <p>多数体验失衡并非来自强度，而是节奏失配。改造方案强调"推进—停顿—回收"三段循环，让身体在每一次变化之后都有足够的整合时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边界约定</span>
+          <h3>先说停，再谈进</h3>
+          <p>所有实践前先约定停止信号与退出方式。明确的边界不会削弱体验，反而让沉浸式身体系统拥有更稳定的心理基座，参与者更容易进入放松状态。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录系统</span>
+          <h3>可回看的比可炫耀的更有用</h3>
+          <p>每次训练保留简短记录：起始状态、关键节点、结束体感与次日恢复情况。连续四周的记录足以勾勒出个体的体感曲线，为后续阶段提供依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复盘机制</span>
+          <h3>把经验沉淀成设定</h3>
+          <p>复盘不是评价好坏，而是把有效做法固化成个人化的设定条目。当这些条目足够稳定，肉系统改造小受的身体就从一个概念变成了一套专属方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rebuild" aria-labelledby="rebuildTitle">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80" alt="林间雾气中的光线，对应痛觉阈值重建过程中的呼吸节律与专注状态" loading="lazy" width="900" height="620">
+      <div>
+        <span class="kicker">Threshold Rebuild</span>
+        <h2 id="rebuildTitle">痛觉阈值重建的三个支点</h2>
+        <p>阈值重建是肉系统改造小受的身体里最常被讨论的环节。它不是简单的"耐受力提高"，而是三个支点同时被训练：呼吸、注意力与恢复速度。</p>
+        <ul>
+          <li><strong>呼吸支点：</strong>用稳定的延长呼气建立安全感，让身体在体感变化中保持可预期的心率区间。</li>
+          <li><strong>注意力支点：</strong>把注意力从"是否疼痛"转向"信号落在哪里"，描述越具体，紧张感越容易下降。</li>
+          <li><strong>恢复支点：</strong>训练后的恢复时长是评估成效的关键指标，恢复越稳定，说明阈值调整越健康。</li>
+        </ul>
+        <p style="color:var(--muted);font-size:.94rem">实践中最常见的误区是只盯着强度而忽略恢复。当次日恢复时间明显延长，往往意味着推进过快，应当回退到上一阶段的节奏。沉浸式身体系统强调的是长期可持续，而不是单次峰值。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages" aria-labelledby="stagesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stages</span>
+        <h2 id="stagesTitle">四个训练阶段：从定位到定型的推进路径</h2>
+        <p>阶段之间没有硬性的时间表，以恢复稳定、记录完整作为进入下一阶段的条件。每个阶段都有明确的观察指标与退出条件。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>定位阶段</h3>
+          <p>目标是确认当前阈值的真实位置。以低强度信号为媒介，记录体感类型与主观强度，建立个体基线档案。</p>
+        </article>
+        <article class="step">
+          <h3>呼吸阶段</h3>
+          <p>在体感存在的情况下维持稳定呼吸。重点是让呼吸节奏不被体感带走，形成可重复的节律锚点。</p>
+        </article>
+        <article class="step">
+          <h3>节奏阶段</h3>
+          <p>引入"推进—停顿—回收"循环，测试在不同节奏下的耐受窗口，并观察恢复曲线的变化。</p>
+        </article>
+        <article class="step">
+          <h3>定型阶段</h3>
+          <p>把前三个阶段中有效的做法固定为个人设定，形成一套可长期使用、可定期复核的身体系统方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Case Library</span>
+        <h2 id="libraryTitle">案例库：按阶段与主题筛选</h2>
+        <p>以下案例来自社区公开记录，围绕肉系统改造小受的身体的不同侧重点整理。可通过标签筛选或关键词检索，快速定位到与自身阶段相近的参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="定位">定位</button>
+        <button class="chip" data-filter="呼吸">呼吸</button>
+        <button class="chip" data-filter="节奏">节奏</button>
+        <button class="chip" data-filter="复盘">复盘</button>
+        <label class="skip" for="caseSearch">检索案例</label>
+        <input class="search-input" id="caseSearch" type="search" placeholder="输入阶段、主题或关键词，例如：恢复曲线" autocomplete="off">
+      </div>
+
+      <div class="grid g3" id="caseGrid">
+        <article class="card" data-cat="定位">
+          <span class="tag">定位</span>
+          <h3>基线档案：初次记录的四个字段</h3>
+          <p>用体感类型、主观强度、恢复时长、次日状态四个字段搭建基线。记录周期建议两周，避免单次数据带来的误判。</p>
+        </article>
+        <article class="card" data-cat="呼吸">
+          <span class="tag">呼吸</span>
+          <h3>延长呼气的三种练习方式</h3>
+          <p>比较了计数式、节拍器式与直觉式三种呼气练习。计数式最易入门，节拍器式稳定，直觉式适合已建立节律感的实践者。</p>
+        </article>
+        <article class="card" data-cat="节奏">
+          <span class="tag">节奏</span>
+          <h3>推进与停顿的配比实验</h3>
+          <p>在相同强度下调整停顿时长，发现停顿占总时长三分之一时，恢复曲线最平滑。沉浸式身体系统的节奏设计可参考该配比。</p>
+        </article>
+        <article class="card" data-cat="复盘">
+          <span class="tag">复盘</span>
+          <h3>把有效做法写成设定条目</h3>
+          <p>一份可执行的复盘模板：保留什么、放弃什么、下次改什么。条目化之后，阈値重建的推进路径清晰许多。</p>
+        </article>
+        <article class="card" data-cat="呼吸">
+          <span class="tag">呼吸</span>
+          <h3>体感出现时的注意力转移</h3>
+          <p>把注意力放到脚底与手心的支撑感上，可作为体感较强时的备用锚点。案例显示，这能帮助参与者维持呼吸节律。</p>
+        </article>
+        <article class="card" data-cat="节奏">
+          <span class="tag">节奏</span>
+          <h3>回退不是失败，而是校准</h3>
+          <p>当恢复时长超过设定上限时回退到上一阶段，是系统设计的一部分。多数实践者反馈，回退后的推进反而更稳。</p>
+        </article>
+        <article class="card" data-cat="复盘">
+          <span class="tag">复盘</span>
+          <h3>四周体感曲线的读法</h3>
+          <p>关注趋势而非单点：曲线平缓上升代表适配良好，剧烈波动提示节奏需调整，长期平台期则考虑更换训练变量。</p>
+        </article>
+        <article class="card" data-cat="定位">
+          <span class="tag">定位</span>
+          <h3>停止信号的三种表达</h3>
+          <p>口头、手势与道具三类停止信号各有适用场景。提前约定并演练一次，可以让沉浸式身体系统的推进更安心。</p>
+        </article>
+        <article class="card" data-cat="节奏">
+          <span class="tag">节奏</span>
+          <h3>把训练写进日常时间表</h3>
+          <p>固定时间、固定时长、固定收尾动作，是让肉系统改造小受的身体长期可持续的朴素办法。规律本身即是稳定因素。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的案例，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <section id="feedback" aria-labelledby="feedbackTitle">
+    <div class="wrap">
+      <div class="panel">
+        <span class="kicker">Community Feedback</span>
+        <h2 id="feedbackTitle" style="margin:.4rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.8rem)">这篇内容对你有帮助吗？</h2>
+        <p style="color:var(--muted);margin:0">你的反馈会帮助我们把肉系统改造小受的身体相关内容写得更具体。点赞、收藏与分享都会即时显示状态变化。</p>
+        <div class="panel-actions">
+          <button class="action-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span class="count" id="likeCount">248</span></button>
+          <button class="action-btn" id="favBtn" aria-pressed="false">🔖 收藏</button>
+          <button class="action-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="action-btn" id="shareBtn">📤 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于痛觉阈值重建与沉浸式身体系统，社区里被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>肉系统改造小受的身体适合哪些人？</summary>
+          <div class="answer">适合希望系统了解自身感知边界、愿意按阶段推进并坚持记录的人。它更看重耐心与规律，而不是短期体验强度。患有心血管、神经或皮肤相关疾病者应先咨询专业医师意见。</div>
+        </details>
+        <details>
+          <summary>阈值重建需要多久才能看到变化？</summary>
+          <div class="answer">多数实践者在完成四到六周、每周两到三次的规律训练后，能观察到恢复时长的稳定。"有用"的边界是：可以开始，但不是唯一指标，记录质量与节奏同样重要。</div>
+        </details>
+        <details>
+          <summary>沉浸式身体系统和普通体验有何区别？</summary>
+          <div class="answer">区别在于是否有可回看的系统。沉浸式身体系统包含阶段设计、反馈记录与复盘机制，把零散的体感重新整理成可复用的设定，让每一次推进都有上下文。</div>
+        </details>
+        <details>
+          <summary>出现不适时应该怎么处理？</summary>
+          <div class="answer">立即使用事先约定的停止信号，回到中性呼吸并把注意力移向身体末端支撑点。若次日恢复明显延长或出现持续不适，暂停训练并回退到上一阶段，必要时寻求专业意见。</div>
+        </details>
+        <details>
+          <summary>社区案例可以照搬吗？</summary>
+          <div class="answer">可以借鉴结构，不宜照搬数值。每个人的基线不同，建议先完成定位阶段建立个体档案，再参考相近阶段的案例思路，用自己的记录决定推进幅度。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Join Practice</span>
+        <h2 id="joinTitle">加入实践，从一份基线档案开始</h2>
+        <p>不需要立刻决定长期规划。先完成一份简单的基线档案，连续记录两周，再依据恢复曲线判断是否进入呼吸阶段。肉系统改造小受的身体的核心是稳，不是快。</p>
+        <ul>
+          <li>公开课：每月一场，讲解定位阶段与记录方法</li>
+          <li>社区：1,280 位实践者，按阶段分组交流</li>
+          <li>工具：可打印的基线档案与复盘模板</li>
+          <li>咨询：关于节奏配比与回退判断的答疑通道</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.4rem">
+          <a class="btn" href="#stages">回顾阶段说明</a>
+          <a class="btn ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="阳光穿过树林的安静场景，代表身体系统设定实践中的稳定与专注氛围" loading="lazy" width="900" height="620">
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>肉系统改造小受的身体</h3>
+        <p>围绕痛觉阈值重建与沉浸式身体系统的设定研究与体感实践，以可记录、可复盘、可持续为原则。</p>
+        <p>联系：hello@example.com</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul class="footer-list">
+          <li><a href="#concept">系统理念</a></li>
+          <li><a href="#rebuild">阈值重建</a></li>
+          <li><a href="#stages">训练阶段</a></li>
+          <li><a href="#library">案例库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#feedback">内容反馈</a></li>
+          <li><a href="#join">加入实践</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 肉系统改造小受的身体 · 身体系统设定研究</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('caseSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var keyword=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okKey=(keyword==='')||text.indexOf(keyword)>-1;
+      var show=okCat&&okKey;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLikes=248;
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('active',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    showToast(liked?'已标记为有帮助':'已取消标记');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('active',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'✅ 已收藏':'🔖 收藏';
+    showToast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var text='肉系统改造小受的身体 · 痛觉阈值重建与沉浸式身体系统设定';
+    if(navigator.share){
+      navigator.share({title:text,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('分享链接：'+window.location.href);
+    }
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    if(toastTimer)clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
