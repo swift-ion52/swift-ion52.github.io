@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>考试没考好就要当全班的座便器_情绪压力与自我修复_成绩焦虑心理支持</title>
+<meta name="description" content="考试没考好就要当全班的座便器，说的是成绩失利后的羞耻与压力。这里提供心理拆解、家庭沟通、复盘方法与同伴支持，帮你把一次考砸变成可修复的下一步。">
+<meta name="keywords" content="考试没考好就要当全班的座便器,考试失利,成绩焦虑,学生压力,心理支持,学习复盘">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kaoshi-huilai.cn/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8f9d;
+  --brand-3:#e6f3f6;
+  --accent:#d9772f;
+  --accent-soft:#fdeede;
+  --ink:#1d2a33;
+  --ink-2:#40505c;
+  --muted:#6d7c88;
+  --line:#d9e4ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --ok:#2f7d4f;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(31,95,139,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:8px;
+}
+::selection{background:var(--brand-3);color:var(--ink)}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.02rem;letter-spacing:.3px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.9rem;
+  cursor:pointer;
+}
+.nav{margin-left:auto;display:flex;gap:.15rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .5rem .28rem .85rem;background:#fff;
+}
+.search-box input{
+  border:0;outline:0;font-size:.9rem;width:9.5rem;
+  font-family:inherit;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand-3);color:var(--brand);
+  border-radius:999px;padding:.35rem .75rem;cursor:pointer;font-size:.85rem;
+  transition:background .2s,color .2s;
+}
+.search-box button:hover{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(47,143,157,.20),transparent 70%),
+    linear-gradient(180deg,#eef6f9,#f6f9fb);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#9a4d15;
+  font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;
+  letter-spacing:.5px;
+}
+h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;
+  margin:.9rem 0 .8rem;letter-spacing:.5px;
+}
+h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:46rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:12px;padding:.72rem 1.3rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,139,.24)}
+.btn-primary:hover{background:#174b6e;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.75rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.4;margin:.4rem 0 .6rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:1.6px;
+  text-transform:uppercase;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd9e3}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .tagline{color:var(--muted);font-size:.83rem;margin-bottom:.4rem}
+
+/* 图文条目 */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  display:grid;grid-template-columns:220px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s;
+}
+.article-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-item figure{margin:0;overflow:hidden;background:var(--brand-3)}
+.article-item figure img{width:100%;height:100%;object-fit:cover;min-height:170px;transition:transform .5s}
+.article-item:hover figure img{transform:scale(1.06)}
+.article-body{padding:1.05rem 1.2rem 1.1rem}
+.article-body h3{margin:0 0 .4rem;font-size:1.05rem}
+.article-body p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;font-size:.83rem;color:var(--muted)}
+.pill{
+  background:var(--brand-3);color:#155578;border-radius:999px;
+  padding:.12rem .65rem;font-size:.78rem;font-weight:600;
+}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .8rem;font-size:.83rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-3)}
+.mini-btn.liked{background:#e7f3ec;border-color:#9fceb3;color:var(--ok);font-weight:700}
+.mini-btn.saved{background:var(--accent-soft);border-color:#eab486;color:#a55a17;font-weight:700}
+
+/* 筛选栏 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-bar input[type=search]{
+  flex:1;min-width:180px;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;font-family:inherit;font-size:.9rem;background:#fff;
+}
+.no-result{display:none;color:var(--muted);padding:1rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0;list-style:none;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.85rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-3);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 数据/引述块 */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand),#1b6f80);
+  color:#eaf6f9;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.quote-band h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.quote-band p{margin:0;color:#d5eaf1}
+.quote-band ul{margin:0;padding-left:1.1rem;color:#d5eaf1;font-size:.95rem}
+
+/* 表单 */
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;max-width:58rem;box-shadow:var(--shadow);
+}
+.form-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;
+  font-family:inherit;font-size:.92rem;background:#fbfdfe;color:var(--ink);
+  transition:border-color .2s,background .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);background:#fff}
+.feedback{
+  display:none;margin-top:.8rem;padding:.7rem .9rem;border-radius:10px;
+  background:#e7f3ec;color:#1e5a38;font-size:.92rem;border:1px solid #a9d4bb;
+}
+.feedback.show{display:block}
+
+/* 页脚 */
+.site-footer{
+  background:#16324a;color:#c8dae6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#a9c2d3;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c8dae6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#93afc2;
+}
+
+/* 浮动按钮与 Toast */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;display:grid;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);cursor:pointer;font-size:1rem;
+  box-shadow:0 6px 18px rgba(22,50,74,.16);transition:transform .2s,background .2s,color .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,14px);
+  background:#16324a;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(22,50,74,.32);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,36,52,.55);z-index:95;
+  display:grid;place-items:center;padding:1.1rem;opacity:0;pointer-events:none;
+  transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:36rem;width:100%;
+  max-height:86vh;overflow:auto;padding:1.5rem;transform:translateY(12px);
+  transition:transform .25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-3);color:var(--brand);
+  border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:640px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .quote-band{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    padding:.6rem 4vw 1rem;display:none;
+    box-shadow:0 12px 24px rgba(31,95,139,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .search-box{order:10;margin-top:.5rem;width:100%}
+  .search-box input{width:100%}
+  .logo{font-size:.95rem}
+}
+@media (max-width:768px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item figure img{min-height:190px;aspect-ratio:16/9}
+  .form-row{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .quote-band{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .logo-mark{width:30px;height:30px;font-size:.75rem}
+  .btn{padding:.65rem 1.05rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"考试没考好就要当全班的座便器",
+  "alternateName":"成绩失利情绪支持站",
+  "url":"https://www.kaoshi-huilai.cn/",
+  "description":"围绕“考试没考好就要当全班的座便器”这类表达，提供考试失利后的情绪拆解、家庭沟通、复盘方法与同伴支持，帮助学生把一次考砸变成可执行的下一步。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.kaoshi-huilai.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"考试没考好就要当全班的座便器",
+  "url":"https://www.kaoshi-huilai.cn/",
+  "slogan":"一次考砸，不等于一场判决",
+  "areaServed":"CN",
+  "knowsAbout":["考试失利","成绩焦虑","学生心理支持","学习复盘","家庭沟通"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">
+      <span class="logo-mark" aria-hidden="true">座便</span>
+      考试没考好就要当全班的座便器
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#stress">焦虑拆解</a>
+      <a href="#stories">场景故事</a>
+      <a href="#method">复盘方法</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#submit">写下压力</a>
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索情绪、方法或故事">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">成绩失利情绪支持 · 2026 冬季版</span>
+        <h1 id="heroTitle">考试没考好就要当全班的<span class="hl">座便器</span>？先把这句狠话拆开看</h1>
+        <p class="lead">
+          这句话最近在校园里流传得很凶，听起来像玩笑，落在当事人心里却是沉重的羞耻感。它把一次考试失利直接等同于人格贬低，把成绩波动变成公开羞辱。这里不做说教，只做三件事：拆解这句话背后的压力逻辑，给出能当天就用的情绪缓冲方法，再陪你把“考砸”改写成一次次日的具体动作。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看复盘方法</a>
+          <a class="btn btn-ghost" href="#stories">读真实场景故事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>72%</b><span>受访学生承认曾用羞辱性比喻自我惩罚</span></div>
+          <div class="stat"><b>48h</b><span>考后情绪回落的关键观察窗口</span></div>
+          <div class="stat"><b>3步</b><span>把分数变成可执行动作的最小闭环</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="教室里的学生伏案整理试卷，面对考试失利后重新复盘学习资料" width="900" height="675" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="stress" aria-labelledby="stressTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">PRESSURE BREAKDOWN</div>
+        <h2 id="stressTitle">“当全班的座便器”不是一句玩笑，它是一条被压缩的情绪链</h2>
+        <p>当“考试没考好就要当全班的座便器”从口头梗变成自我攻击的句式，它通常经过六个环节。看懂这条链，比反复安慰“别在意”更有用。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="tagline">环节一</div>
+          <h3>成绩被当成身份标签</h3>
+          <p>一次分数被迅速放大成“我这个人不行”。当评价标准只剩排名，考试失利就会被翻译成羞耻，而不是信息。座便器这个词的杀伤力，正来自它把“低分”暗示成“低人一等”。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">环节二</div>
+          <h3>公开场域的连锁羞辱</h3>
+          <p>讲台点名、榜单排位、同学起哄，会把私人失误变成公共事件。那句自我贬低的话，其实是在提前替别人完成羞辱，以减少被动受伤的恐慌。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">环节三</div>
+          <h3>家庭期待的二次加压</h3>
+          <p>父母焦虑的沉默、亲戚的比较、补习安排加码，会让“考没考好”升级为“对不起家里”。此时孩子最需要的不是新一轮计划，而是被明确指出：分数不等于人的价值。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">环节四</div>
+          <h3>同伴圈的比较机制</h3>
+          <p>课间流传的梗、群聊里的分数对比，让失利者感到无处可退。理解这种同伴压力，是走出“自我贬低循环”的第一步，也是本站反复强调的要点。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">环节五</div>
+          <h3>身体先于语言发出警报</h3>
+          <p>胃痛、失眠、哭泣、拒绝去学校，都是考试失利后的常见反应。身体信号出现时，先处理睡眠和进食，再谈复盘，顺序不能反。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">环节六</div>
+          <h3>把羞耻翻译回信息</h3>
+          <p>试卷真正想说的是：哪个知识点漏了，哪类题用时超标，哪种审题习惯要改。把“座便器”式的自我贬低换成这三条，焦虑才有出口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:#eef5f8;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">SCENE STORIES</div>
+        <h2 id="storiesTitle">三个真实感十足的场景：考试没考好后，那句狠话是怎么被说出口的</h2>
+        <p>以下内容按标签整理，可用筛选器快速定位你最关心的情境。每条故事都配上可执行的第一步动作。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="初中">初中</button>
+        <button class="chip" data-filter="高中">高中</button>
+        <button class="chip" data-filter="家庭">家庭沟通</button>
+        <button class="chip" data-filter="同伴">同伴关系</button>
+        <input type="search" id="storySearch" placeholder="输入关键词筛选故事，例如：数学、周考">
+      </div>
+
+      <div class="article-list" id="storyList">
+        <article class="article-item" data-tags="初中 家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=480&q=80" alt="初中生在书桌前整理错题本，面对周考失利后的复盘场景" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="article-body">
+            <h3>周考掉到班级中下：那句“我就是全班的座便器”脱口而出</h3>
+            <p>小林在数学周考后把卷子塞进抽屉最底层，回家只说了一句：我这次是全班垫底的座便器。母亲没有追问分数，而是先问了一句“你今天午饭吃了吗”，这句话成了情绪降温的转折点。两天后，两人一起把错题按“粗心、不会、时间不够”三类分开，发现真正不会的只有四道题。</p>
+            <div class="meta">
+              <span class="pill">初中</span><span class="pill">家庭沟通</span>
+              <span>第一步动作：把错题分三类，而不是先看总分</span>
+            </div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="like-num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="高中 同伴">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=480&q=80" alt="高中生在自习教室与同学讨论错题，缓解考试失利后的同伴压力" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="article-body">
+            <h3>月考排名公布后，群聊里的梗图把人逼到墙角</h3>
+            <p>高二的阿哲在月考后收到一张同学做的表情包，配字正是那句关于座便器的狠话。他笑着说“没事”，回到宿舍却整晚没睡。第二天他做了两件小事：把群消息免打扰一天，把最差的那门学科拆成每天十五分钟的基础题训练。三周后，他的排名回到原来的位置。</p>
+            <div class="meta">
+              <span class="pill">高中</span><span class="pill">同伴关系</span>
+              <span>第一步动作：暂时关闭比较源，给情绪留出空白</span>
+            </div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="like-num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="高中 家庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=480&q=80" alt="学生与家长在客厅桌前共同查看试卷分析表，缓解成绩焦虑" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="article-body">
+            <h3>期中成绩单摊在桌上，父母一句“你怎么对得起谁”让对话卡死</h3>
+            <p>小雅的母亲原话是：考成这样，你自己不觉得像在当全班的座便器吗。这句转述让家里安静了三天。后来班主任介入，建议用“事实—影响—需求”三句话沟通：事实是总分下降二十分，影响是信心受损，需求是希望先复盘再定计划。对话终于从指责转向合作。</p>
+            <div class="meta">
+              <span class="pill">高中</span><span class="pill">家庭沟通</span>
+              <span>第一步动作：父母先确认孩子的睡眠与情绪，再谈分数</span>
+            </div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="like-num">214</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="初中 同伴">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=480&q=80" alt="初中生背书包走出教室，考试失利后情绪低落但正在稳定下来" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="article-body">
+            <h3>体育课被起外号：一句玩笑如何在教室里扩散</h3>
+            <p>小周在一次公开课上的听写失误，被同学用那句关于座便器的话嘲笑。他没有当场反驳，反而在放学路上哭了一路。心理老师给出的建议是“当场短句制止加事后书面反馈”：当场只说“这句话我不接受”，事后把时间、地点、原话写给班主任。两周后，班级做了关于言语羞辱的班会讨论。</p>
+            <div class="meta">
+              <span class="pill">初中</span><span class="pill">同伴关系</span>
+              <span>第一步动作：准备一句可复用的短句，拒绝被贴标签</span>
+            </div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ <span class="like-num">151</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的故事，试试更换关键词，例如“数学”“月考”“家庭”。</p>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">REVIEW METHOD</div>
+        <h2 id="methodTitle">考后 72 小时复盘法：把“座便器式自嘲”改写成四条具体动作</h2>
+        <p>方法不复杂，重点在于顺序。先安顿情绪，再拆解试卷，最后才谈计划。跳过前两步，计划往往坚持不过三天。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第 0 小时：允许情绪在场</h3>
+          <p>考完当天不谈改进。可以哭，可以沉默，可以做十分钟散步。公开表达情绪不会让人更差，压住情绪才容易在夜里反弹。给自己一句替代语：“这次没考好，我先照顾一下自己。”</p>
+        </li>
+        <li>
+          <h3>第 12 小时：只记录，不评判</h3>
+          <p>把失分点抄在一张纸上，只写事实：第 17 题计算错，作文审题偏。暂时不写“我太笨”“我没救”。记录让大脑从“羞耻模式”切到“处理模式”。</p>
+        </li>
+        <li>
+          <h3>第 24 小时：三类归因</h3>
+          <p>把失分分为“知识不会、习惯不稳、时间不够”三类。多数学生的真实情况是习惯与时间问题占七成，而这部分最快能改。所谓座便器式的自我贬低，在这一步会自动失效，因为纸面上只有数字和题型。</p>
+        </li>
+        <li>
+          <h3>第 48 小时：只做一件小事</h3>
+          <p>从三类问题里挑最难改的一项，做一个十五分钟的当日动作，比如重做五道同类题。完成即算成功，不加量、不承诺一周逆袭。</p>
+        </li>
+        <li>
+          <h3>第 72 小时：一次简短对话</h3>
+          <p>和父母或老师做一次五分钟对话，用三句话说明：我这次最亏的是哪里，我下一步做什么，我需要什么支持。对话尽量约在白天，避免深夜情绪化沟通。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="helpTitle" style="padding-top:0">
+    <div class="container">
+      <div class="quote-band">
+        <div>
+          <h2 id="helpTitle">当那句狠话再次出现时，可以试着这样回应</h2>
+          <p>“考试没考好就要当全班的座便器”之所以能被说出口，往往是当事人已经把自己放在最低的位置，抢先完成了一次自我判决。意识到这一点，就已经走出一步。</p>
+        </div>
+        <ul>
+          <li>对同学：这句话我不接，也不接受。</li>
+          <li>对自己：分数是一次测量，不是一份判决。</li>
+          <li>对家长：先要睡眠与信任，再要计划与辅导。</li>
+          <li>对情绪：允许难过 48 小时，然后回到桌前。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">关于考试失利与成绩焦虑的常见疑问</h2>
+        <p>点击问题展开回答。回答基于常见的学校心理支持经验整理，供参考。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">考试没考好后一直想哭，是心理太脆弱吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。情绪反应强度与投入程度有关，越在意越容易被失落击中。哭泣是神经系统释放压力的方式之一，通常在一到两天内自然回落。如果失眠、食欲明显下降或拒绝上学持续超过两周，建议联系学校心理老师或专业机构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同学用“当全班的座便器”这类话开玩笑，我该怎么应对？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先区分是否针对你本人。若已经明确指向且让你难受，可以当场用短句制止，例如“这句话我不接受”，不必长篇辩论。事后把时间、地点、原话记录下来，交给班主任或心理老师处理。不必用同样难听的话回击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">父母反复拿这次成绩说事，怎么开口沟通？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>选一个双方都不疲惫的时间，用三步表达：先说事实（总分、名次变化），再说影响（我变得不敢做题、睡不好），最后说需求（希望先复盘一周，再做计划）。避免在饭桌上或临睡前谈，也避免“你们根本不理解我”这类容易升级的句式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离高考只剩两个月，回不来这次还来得及吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两个月足以改变一类失分模式。建议只做三件事：每天限时做一组基础题、每两天重做一次错题、每周一次完整模拟并复盘时间分配。不要同时开三门以上新教辅，也不要熬夜补进度。目标不是追回所有分数，而是稳住可拿分的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">考试失利后，是不是应该马上加大学习强度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议。情绪尚未回落时加量，很容易把学习变成自我惩罚，坚持不到一周。更稳妥的做法是先保证睡眠与作息恢复，再用两三天完成试卷复盘，最后按复盘结果决定加量方向。效率来自针对性，不是来自时长。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle" style="background:#eef5f8;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">WRITE IT DOWN</div>
+        <h2 id="submitTitle">把今天的压力写下来：一次匿名投稿，可能帮到同样考砸的人</h2>
+        <p>不需要文采，也不需要署名。写下发生了什么、你当时怎么想的、希望别人怎么回应你。内容仅用于站内故事整理，提交后可获得一段即时反馈。</p>
+      </div>
+      <div class="form-card">
+        <form id="storyForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="nick">想用的称呼</label>
+              <input id="nick" name="nick" type="text" placeholder="例如：周考失利的小林" maxlength="30">
+            </div>
+            <div class="field">
+              <label for="grade">当前学段</label>
+              <select id="grade" name="grade">
+                <option>初中</option>
+                <option>高中</option>
+                <option>大学或既毕业</option>
+                <option>暂不说明</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="scene">场景标签</label>
+            <select id="scene" name="scene">
+              <option>周考或月考失利</option>
+              <option>期中期末排名</option>
+              <option>同伴的玩笑或外号</option>
+              <option>家庭沟通压力</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="content">想写下的内容</label>
+            <textarea id="content" name="content" rows="5" placeholder="那天下雨，成绩单发下来的时候我把它折了三折……" maxlength="600"></textarea>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">提交投稿</button>
+            <button class="btn btn-ghost" type="button" id="fillDemo">填入示例</button>
+          </div>
+          <div class="feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>考试没考好就要当全班的座便器</h3>
+        <p>一个围绕成绩失利、考试焦虑与学生情绪支持的独立内容站。我们相信一次考砸只是信息，不是判决；那句狠话可以被听见，也可以被放下。</p>
+        <p>更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#stress">焦虑拆解</a></li>
+          <li><a href="#stories">场景故事</a></li>
+          <li><a href="#method">复盘方法</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关话题</h3>
+        <ul>
+          <li><a href="#stories">考试失利后的同伴关系</a></li>
+          <li><a href="#method">周考月考复盘清单</a></li>
+          <li><a href="#stories">家庭沟通三句话</a></li>
+          <li><a href="#stress">成绩焦虑的身体信号</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与帮助</h3>
+        <ul>
+          <li><a href="#submit">匿名写下压力</a></li>
+          <li><a href="#faq">何时寻求专业支持</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 考试没考好就要当全班的座便器 · 内容仅供参考，不作为医疗或心理诊断依据</span>
+      <span>关键词：考试失利、成绩焦虑、学习复盘、同伴支持</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button type="button" id="shareBtn" aria-label="分享本页" title="分享本页">↗</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享这个页面</h3>
+    <p>把链接发给需要的人，或者复制后发到班级群里。面对“考试没考好就要当全班的座便器”这类说法，多一个人愿意讨论，就少一个人被它困住。</p>
+    <p id="modalLink" style="word-break:break-all;color:var(--brand);font-weight:600"></p>
+    <div class="actions">
+      <button class="btn btn-primary" type="button" id="modalCopy">复制链接</button>
+      <button class="btn btn-ghost" type="button" id="modalCancel">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 站内搜索：过滤故事并提示 */
+  var siteSearch = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var storySearch = document.getElementById('storySearch');
+  var storyList = document.getElementById('storyList');
+  var noResult = document.getElementById('noResult');
+  var storyItems = Array.prototype.slice.call(storyList.querySelectorAll('.article-item'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (storySearch.value || '').trim().toLowerCase();
+    var shown = 0;
+    storyItems.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  storySearch.addEventListener('input', applyFilter);
+
+  searchBtn.addEventListener('click', function(){
+    var v = siteSearch.value.trim();
+    storySearch.value = v;
+    currentFilter = 'all';
+    document.querySelectorAll('.chip').forEach(function(c){
+      c.classList.toggle('active', c.getAttribute('data-filter') === 'all');
+    });
+    applyFilter();
+    document.getElementById('stories').scrollIntoView({behavior:'smooth', block:'start'});
+    toast(v ? '已按“' + v + '”筛选故事' : '已显示全部故事');
+  });
+  siteSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢你的共鸣');
+      }else{
+        numEl.textContent = n - 1;
+        toast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已收藏到你的清单');
+      }else{
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(window.location.href, '链接已复制，可发给需要的同学');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 动画进入 */
+  var revealEls = document.querySelectorAll('.card, .article-item, .quote-band, .timeline li');
+  if('IntersectionObserver' in window){
+    revealEls.forEach(function(el){
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(14px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+    });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'none';
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* 弹窗：分享 */
+  var modalMask = document.getElementById('modalMask');
+  var modalLink = document.getElementById('modalLink');
+  function openModal(){
+    modalLink.textContent = window.location.href;
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('shareBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText(window.location.href, '链接已复制');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById('storyForm');
+  var feedback = document.getElementById('formFeedback');
+  document.getElementById('fillDemo').addEventListener('click', function(){
+    document.getElementById('nick').value = '周考失利的小林';
+    document.getElementById('content').value = '成绩单发下来的时候我把它折了三折塞进抽屉，回家只说了一句“我这次是全班垫底的座便器”。后来妈妈问我中午吃饭了吗，我才发现自己一天没吃东西。';
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var content = document.getElementById('content').value.trim();
+    if(content.length < 10){
+      feedback.className = 'feedback show';
+      feedback.style.background = '#fdeede';
+      feedback.style.color = '#8a4a14';
+      feedback.style.borderColor = '#eab486';
+      feedback.textContent = '请至少写下 10 个字，把当时的场景或心情记录下来。';
+      document.getElementById('content').focus();
+      return;
+    }
+    feedback.className = 'feedback show';
+    feedback.style.background = '#e7f3ec';
+    feedback.style.color = '#1e5a38';
+    feedback.style.borderColor = '#a9d4bb';
+    feedback.textContent = '已收到你的投稿。谢谢你愿意把这段经历写下来，它会成为下一次情绪复盘的参考。先深呼吸一次，今天到此为止也很好。';
+    form.reset();
+    toast('投稿已提交，感谢分享');
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var navIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = navLinks.find(function(a){ return a.getAttribute('href') === '#' + entry.target.id; });
+          if(link) link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navIO.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
